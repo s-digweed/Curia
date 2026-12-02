@@ -69,8 +69,8 @@ http://mmoney.flive.skcdn.com/mmoneymobile/smil:money.smil/playlist.m3u8
 https://tving-live-o2-xcdn.tving.com/o2/v1/019b8ccb7875153d78653848a01248/019b8cebaab8153d78653848a0124b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3ODQxMzU0NDcsInBhdGgiOiIvbzIifQ.HFJsvsjnBsKzCgdlbKKBMlbQfopVOFLs7DFqn-2lzCg
 #EXTINF:-1 tvg-id="MBN Plus.kr" tvg-name="MBN Plus" group-title="General" tvg-logo="https://i.imgur.com/8isw1U0.png",MBN Plus
 https://tving-live-o2-skcdn.tving.com/o2/v1/019db8dc792a1eb80e7942932b5c1/019dd8e25eab153d7865157cdbfbda/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzg0MTM1NDMwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=EYaY7bUtzNk6fqHR4t1qDc1vpB9RRbeFTLxWaLNIE9PzwCllAMCjpq~equR7SsjqKn9GLDgxd-Sd2zkYseieY9n7TaKuMa7u0NkaFu8foaQZ81XSLEajr8j-dy-reWO1f8I0NzVm0jrotBiDU7tWKiJZyfvU9j-RIo6ysIBEWud1k5b95Qnai8cqJPsOLPcbkuL93qOd5O4oryEOI1uHx0EJoQbuCgQJWsCONoy7gmKPefyQyqAFQkXJAJj~FbpBHO1szY1UWs6uC31BzdaT32tuns1HjwGEzMzL9CFnWa17dN3-YV~t~q30XVhKjz8HQUfxmIG~0oXESmyyJ7lNrA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-# PARKED #EXTINF:-1 tvg-id="Mnet.kr" tvg-name="Mnet" group-title="General" tvg-logo="https://i.imgur.com/DGH10Z2.png",Mnet
-# PARKED https://k227.jk-cdn.com/watch/live.m3u8?video=mnet_540&sid=SC46Lwd9aCihIv74PE76odBGLTwnTgpH9GyOD6eg&secret=390a59b7f8b450dfb170e5c47590050f&time=1773168944
+#EXTINF:-1 tvg-id="Mnet.kr" tvg-name="Mnet" group-title="General" tvg-logo="https://i.imgur.com/DGH10Z2.png",Mnet
+https://tving-live-o2-xcdn.tving.com/o2/v1/019d66afd810153d786553381d0e3/019d719c3005153d786553381d0f0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3ODc0ODYwMDMsInBhdGgiOiIvbzIifQ.Qa8DBN38HrUnCUgzFgmjiIjWFas4f-3gISWCRTFPAl4
 #EXTINF:-1 tvg-id="NHK WORLD-JAPAN.kr" tvg-name="NHK World" group-title="General" tvg-logo="https://devmedia.discovernikkei.org/articles/6844/NHK.jpg",NHK World
 https://live-th10.myjktv.com:443/watch/live.m3u8?video=nhk_wold_540&sid=VQ5jdk6wCPjw6VcPfOv76Syot6CoP9YgzBLFeHjZ&secret=a86dad9133b53ffc834fe98b63c98919&time=1742558568
 #EXTINF:-1 tvg-id="nhtv.kr" group-title="General",NHTV
@@ -150,7 +150,7 @@ http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="JTV 전주방송.kr" tvg-name="SBS JTV" group-title="Local" tvg-logo="https://i.imgur.com/byss0Ld.png",SBS JTV
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KBC 광주방송.kr" tvg-name="SBS KBC" group-title="Local" tvg-logo="https://i.imgur.com/Srsw4Mi.png",SBS KBC
-http://123.140.197.22/stream/1/play.m3u8
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 # PARKED #EXTINF:-1 tvg-id="UBC 울산방송.kr" tvg-name="SBS UBC" group-title="Local" tvg-logo="https://i.imgur.com/BBCoqIf.png",SBS UBC
 # PARKED https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="KTV 국민방송.kr" tvg-name="Korea TV" group-title="News/Business" tvg-logo="",Korea TV
