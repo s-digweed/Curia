@@ -30,7 +30,7 @@ https://tving-live-o2-xcdn.tving.com/o2/v1/019d668d94731eb80e796d9bd9cae/019d668
 #EXTINF:-1 tvg-id="아이넷TV.kr" tvg-name="iNet" group-title="General" tvg-logo="https://phinf.pstatic.net/tvcast/20180129_229/HC3fY_1517192891626R5SDr_JPEG/1517192891604.jpg",iNet
 https://live-th10.myjktv.com:443/watch/live.m3u8?video=inet_540&sid=OPbFOFpoTQ729gz3U05zWdlE920QJze3POZPfHuO&secret=5121ac51f8f56d26f013a0db2cbe06e9&time=1742556350
 #EXTINF:-1 tvg-id="JTBC.kr" tvg-name="JTBC" group-title="General" tvg-logo="https://i.imgur.com/fCruRmS.png",JTBC
-https://tving-live-o2-xcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3ODc0ODU2NTIsInBhdGgiOiIvbzIifQ.-d-B7SUEH2_tQzvn5xHMdzarn-QN0UbYVKXc2jb-_E0
+https://live-th10.myjktv.com:443/watch/live.m3u8?video=jtbc_540&sid=kbtxyuPVF37QVO3zGKMNyQSQo063cYeik0Vr0GoS&secret=133ec1aaf7cf7cf8f6aa77e714da7059&time=1765892075
 #EXTINF:-1 tvg-id="" tvg-name="JTBC News" group-title="General" tvg-logo="https://play-lh.googleusercontent.com/S8X_ZUKgJCrlf1ihLTXIqodbA0V2m-FPIKlmMdV-z5qmKpLSbmFViUIo4CUnGknx47I",JTBC News
 https://tving-live-o2-xcdn.tving.com/o2/v1/019bf8af365e153d78652a264b9f3f/019bf8afd0fe153d78652a264b9f42/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3ODQxMzUxMzEsInBhdGgiOiIvbzIifQ.Q4ZbL4-QPlR1CMpa9Fc8ZdIO6wq5aLW7PPT0xe5SRrQ
 #EXTINF:-1 tvg-id="JTBC2.kr" tvg-name="JTBC2" group-title="General" tvg-logo="https://i.imgur.com/kljWkXS.png",JTBC2
@@ -250,10 +250,10 @@ https://live-th10.myjktv.com:443/watch/live.m3u8?video=spotv_2_540&sid=6Os571NBi
 #EXTINF:-1 tvg-id="SPOTV Golf & Health.kr" tvg-name="SPOTV Golf & Health" group-title="Sports" tvg-logo="https://i.imgur.com/pjZx3Zj.png",SPOTV Golf & Health
 https://live-th10.myjktv.com:443/watch/live.m3u8?video=ba6bb92c211592d01ed12537b04a19e6&sid=ltn6ql2VEBASSGQmB2Q6UlcDs6BJYAgNf8xQFOmu&secret=0056208f6c8c1f2b1fb4384ef32bc2e3&time=1765891443
 #EXTINF:-1 tvg-id="SPOTV PRIME.kr" tvg-name="SPOTV Prime 1" group-title="Sports" tvg-logo="https://iptv-epg.org/images/E0nu6nZzzS2aAWoQAZrN4tEybmc1_sUQjmn5JOuPDzO_LUMewyOp9e4meA6zMXV_1Hjs990EeJFB6ppZuWfWJ6NKIBmCxsm8gq4yp8GLAkKoT_bhS0jV68L9TVOCuSpTx5j74Mc",SPOTV Prime 1
-https://live-th10.myjktv.com:443/watch/live.m3u8?video=spotv_prime_540&sid=qyI7BM30mUHBJ16jx15KF2NMLVTKKEhI9ZhSC23Y&secret=a8100c7415537e5da2db40962181614a&time=1765892590
+https://k227.jk-cdn.com:443/watch/live.m3u8?video=spotv_on_540&sid=EQlmnOkHl5Esy6PNLmk1Sg1dVK1CKw2tkgZBj7nL&secret=dbbfb4a09b4bd1c862748c947b533db6&time=1765892639
 #EXTINF:-1 tvg-id="SPOTV PRIME2.kr" tvg-name="SPOTV Prime 2" group-title="Sports" tvg-logo="https://iptv-epg.org/images/9z-0VAsOv9i7RRMlwF7CUSCUYBtMo_E3tx4NFFuPUP8w4-VGLEdOsBSs0Y_dytol8FO3OjITpWo-cr_ak3ymO-CtD1E27RiILerf0PdNzUzrmKmfaFBTRRFDNULRP7Ga4tYUBilk",SPOTV Prime 2
 https://live-th10.myjktv.com:443/watch/live.m3u8?video=spotv_on2_540&sid=bQRIUtyfpTIV2IWGvrm9eDXXDpgeD452TYwz27ds&secret=22948804ea0eaae93297a9a5b766ef95&time=1765892812
 #EXTINF:-1 tvg-id="SPOTV PRIME+.kr" tvg-name="SPOTV Prime+" group-title="Sports" tvg-logo="https://iptv-epg.org/images/V_B6BWtk86t2bXKR1Xex2V6yO_X_glDHHWJmBjwqwguebPtkWCtY43rGIgjRw4VfHit0nRrp8fEq2taORd5No1tas_zaIr6gzlBXLwkKcr4qjS7EqYwQbiN2qXn1bijYNATl9ba8mcc",SPOTV Prime+
-https://live-th10.myjktv.com:443/watch/live.m3u8?video=spotv_prime_540&sid=qyI7BM30mUHBJ16jx15KF2NMLVTKKEhI9ZhSC23Y&secret=a8100c7415537e5da2db40962181614a&time=1765892590
+https://k227.jk-cdn.com:443/watch/live.m3u8?video=spotv_on_540&sid=EQlmnOkHl5Esy6PNLmk1Sg1dVK1CKw2tkgZBj7nL&secret=dbbfb4a09b4bd1c862748c947b533db6&time=1765892639
 #EXTINF:-1 tvg-id="tvN SPORTS.kr" tvg-name="tvN Sports" group-title="Sports" tvg-logo="https://iptv-epg.org/images/maIcE3tY6DI3qjW18t9UwI4sgI-Bu4GqGsvxcEqrepAazsHzyo_DLmtSJY3y_aCLEOCTuLk5QzEfQpamtGDE9MO0VnerE5vddhvsJfp7Iy7C",tvN Sports
 https://jmp2.uk/stvp-KRBC800015MH
