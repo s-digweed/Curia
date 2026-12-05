@@ -124,7 +124,7 @@ https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8e090841eb80e7925af014fbd/019dd8
 #EXTINF:-1 tvg-id="EBS KIDS.kr" tvg-name="EBS Kids" group-title="Kids" tvg-logo="https://i.imgur.com/62oo8Bx.png",EBS Kids
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-id="KBS KIDS.kr" tvg-name="KBS Kids" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/KBS_kids.svg/960px-KBS_kids.svg.png",KBS Kids
-http://koreatv.dothome.co.kr/kbskids.php#.m3u8
+http://koreatv.dothome.co.kr/kbskids.php
 #EXTINF:-1 tvg-id="뽀요TV.kr" tvg-name="Poyo TV" group-title="Kids" tvg-logo="https://i.imgur.com/5UiSqE5.png",Poyo TV
 https://live-th10.myjktv.com:443/watch/live.m3u8?video=disney_channel_540&sid=f6coDFH9FZGv5Tl9FZinkVetugwWFq3RjSfNJIWl&secret=c0c2de490583ac54b9710cc8ac2a8636&time=1742556938
 #EXTINF:-1 tvg-id="투니버스.kr" tvg-name="Tooniverse" group-title="Kids" tvg-logo="https://i.imgur.com/Fesm8M3.png",Tooniverse
