@@ -30,7 +30,7 @@ https://tving-live-o2-xcdn.tving.com/o2/v1/019d668d94731eb80e796d9bd9cae/019d668
 #EXTINF:-1 tvg-id="아이넷TV.kr" tvg-name="iNet" group-title="General" tvg-logo="https://phinf.pstatic.net/tvcast/20180129_229/HC3fY_1517192891626R5SDr_JPEG/1517192891604.jpg",iNet
 https://live-th10.myjktv.com:443/watch/live.m3u8?video=inet_540&sid=OPbFOFpoTQ729gz3U05zWdlE920QJze3POZPfHuO&secret=5121ac51f8f56d26f013a0db2cbe06e9&time=1742556350
 #EXTINF:-1 tvg-id="JTBC.kr" tvg-name="JTBC" group-title="General" tvg-logo="https://i.imgur.com/fCruRmS.png",JTBC
-https://noh-slb-samsung-fastcdn.uplus.co.kr/jtbc.stream/noll_index-v1-a1.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&castis.cid=jtbc.strea
+https://live-th10.myjktv.com:443/watch/live.m3u8?video=jtbc_540&sid=kbtxyuPVF37QVO3zGKMNyQSQo063cYeik0Vr0GoS&secret=133ec1aaf7cf7cf8f6aa77e714da7059&time=1765892075
 #EXTINF:-1 tvg-id="" tvg-name="JTBC News" group-title="General" tvg-logo="https://play-lh.googleusercontent.com/S8X_ZUKgJCrlf1ihLTXIqodbA0V2m-FPIKlmMdV-z5qmKpLSbmFViUIo4CUnGknx47I",JTBC News
 https://tving-live-o2-xcdn.tving.com/o2/v1/019bf8af365e153d78652a264b9f3f/019bf8afd0fe153d78652a264b9f42/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3ODQxMzUxMzEsInBhdGgiOiIvbzIifQ.Q4ZbL4-QPlR1CMpa9Fc8ZdIO6wq5aLW7PPT0xe5SRrQ
 #EXTINF:-1 tvg-id="JTBC2.kr" tvg-name="JTBC2" group-title="General" tvg-logo="https://i.imgur.com/kljWkXS.png",JTBC2
@@ -144,7 +144,7 @@ http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 # PARKED #EXTINF:-1 tvg-id="여수 MBC.kr" tvg-name="MBC Yeosu" group-title="Local" tvg-logo="https://i.imgur.com/3VSuYsn.png",MBC Yeosu (여수)
 # PARKED https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CJB 청주방송.kr" tvg-name="SBS CJB" group-title="Local" tvg-logo="https://i.imgur.com/zVunmpQ.png",SBS CJB
-http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
 #EXTINF:-1 tvg-id="JIBS 제주방송.kr" tvg-name="SBS JIBS" group-title="Local" tvg-logo="https://i.imgur.com/iAz0Psw.png",SBS JIBS
 http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="JTV 전주방송.kr" tvg-name="SBS JTV" group-title="Local" tvg-logo="https://i.imgur.com/byss0Ld.png",SBS JTV
@@ -157,8 +157,8 @@ https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="국회방송.kr" tvg-name="NATV (국회방송)" group-title="News/Business" tvg-logo="https://static.skylife.co.kr/upload/channel/201603/logo_natv.png",NATV (국회방송)
 https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8ed46d61eb80e7925af014fc7/019dd8edc8e7153d7865157cdbfbe1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3ODQxMDA3ODQsInBhdGgiOiIvbzIifQ.UWLyLev6NYueovVma5LcpSejip7OE_7RXu9zmAgK7M0
-#EXTINF:-1 tvg-id="NBS한국농업방송.kr" tvg-name="NBS Korea Agricultural Broadcasting" group-title="News/Business" tvg-logo="https://i.imgur.com/pOSroOE.png",NBS Korea Agricultural Broadcasting
-https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
+# PARKED #EXTINF:-1 tvg-id="NBS한국농업방송.kr" tvg-name="NBS Korea Agricultural Broadcasting" group-title="News/Business" tvg-logo="https://i.imgur.com/pOSroOE.png",NBS Korea Agricultural Broadcasting
+# PARKED https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="News Today" group-title="News/Business" tvg-logo="https://d2gpx7np84fwh1.cloudfront.net/media-io/2025/5/22/02NewsToday_logo.44f.9e6d94e2.png?width=384",News Today
 https://amg01923-amg01923c84-amgplt0187.playout.now3.amagi.tv/playlist/amg01923-amg01923c84-amgplt0187/playlist.m3u8
 #EXTINF:-1 tvg-id="tbsTV.kr" tvg-name="TBS" group-title="News/Business" tvg-logo="https://i.imgur.com/iOnWS6V.png",TBS
